@@ -1,0 +1,3 @@
+# 一条流水线：取输入 → 变换 → 输出
+# 也可用英文指令名写：INPUT_ALL TRANSF_DIFF CREATE_ALL
+INPUT_ALL TRANSF_DIFF CREATE_ALL

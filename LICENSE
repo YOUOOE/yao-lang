@@ -1,0 +1,54 @@
+YaoLang License v1.0 — Original Work License
+==============================================
+
+Copyright (c) 2026 YOUOOE. All rights reserved.
+
+This license covers YaoLang (爻语言): its design, language grammar, instruction
+set, virtual machine, compiler and documentation in this repository.
+
+1. Original authorship
+----------------------
+YaoLang is an original work created by YOUOOE ("the Author"). The 64-instruction
+hexagram instruction set, the upper-trigram/lower-trigram encoding scheme and
+the language design are the Author's original creation.
+
+2. What you may do
+------------------
+You may use, copy, study, modify, merge, publish and distribute this software
+and derivative works based on it, including for commercial purposes, provided
+you follow section 3.
+
+3. What you must do
+-------------------
+a) Attribution. You must keep the credit
+
+       YaoLang (爻语言) — original design by YOUOOE
+
+   visible in the source files and documentation of every copy and derivative
+   work, and keep this LICENSE file intact.
+
+b) State changes. If you modify the software, you must state clearly that your
+   version is modified and is derived from YaoLang.
+
+c) No false claim of origin. You may not present YaoLang's design, instruction
+   set, grammar or encoding as your own original invention, nor remove or alter
+   the authorship notice.
+
+4. The name
+-----------
+The names "YaoLang" and "爻语言" identify the original work. You may refer to
+derivative works as "based on YaoLang" or "a fork of YaoLang". You may not use
+these names for anything that is not derived from this work.
+
+5. No warranty
+--------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF THE SOFTWARE.
+
+6. Acceptance
+-------------
+By using, copying or distributing this software you agree to the terms above.
+If you do not agree, you may not use it.
